@@ -23,3 +23,4 @@ description: Книжная серия о событийной культуре 
 
 → [Открыть книгу](knizhnaya-seriya-ivent-kultura/01-knizhnaya_seriya_ivent_kultura.md)
 
+
