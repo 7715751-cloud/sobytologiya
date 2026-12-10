@@ -4,6 +4,9 @@ site_url: https://7715751-cloud.github.io/book-immersive-event/
 
 theme:
   name: material
+    font:
+    text: PT Serif
+    code: JetBrains Mono
   language: ru
   palette:
     - scheme: default
