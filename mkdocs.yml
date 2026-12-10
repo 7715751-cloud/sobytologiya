@@ -6,9 +6,18 @@ theme:
   name: material
   language: ru
   palette:
-    scheme: default
-    primary: custom
-    accent: custom
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Переключить на тёмную тему
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Переключить на светлую тему
   features:
     - navigation.path
 
