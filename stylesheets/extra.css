@@ -1,0 +1,62 @@
+/* ============================================================
+   Палитра сайта «Кейс-анализ События»
+   Светлая тема — тёплая «бумага», тёмная — тёплый кофе.
+   ============================================================ */
+
+/* ---------- СВЕТЛАЯ ТЕМА (по умолчанию) ---------- */
+:root,
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #faf6ef;         /* фон: тёплая бумага */
+  --md-typeset-color: #33302b;            /* текст: мягкий тёмно-серый */
+  --md-primary-fg-color: #4a3b2a;         /* шапка: тёплый тёмно-коричневый */
+  --md-primary-bg-color: #faf6ef;
+  --md-typeset-a-color: #7a4a1f;          /* ссылки: терракотовые */
+  --md-accent-fg-color: #a35a1e;          /* наведение, активные элементы */
+}
+
+[data-md-color-scheme="default"] .md-typeset h1,
+[data-md-color-scheme="default"] .md-typeset h2,
+[data-md-color-scheme="default"] .md-typeset h3 {
+  color: #26221d;                          /* заголовки чуть темнее текста */
+}
+
+[data-md-color-scheme="default"] .md-typeset blockquote {
+  border-left: 0.2rem solid #c9a227;       /* эпиграфы: золотая полоса */
+  color: #4d463c;
+}
+
+[data-md-color-scheme="default"] .md-typeset table:not([class]) th {
+  background-color: #efe7d9;
+}
+
+[data-md-color-scheme="default"] .md-typeset code {
+  background-color: #f1e9dc;
+}
+
+/* ---------- ТЁМНАЯ ТЕМА ---------- */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #211d18;          /* фон: тёплый кофейный, не чёрный */
+  --md-typeset-color: #d8d2c6;             /* текст: кремовый, не белый */
+  --md-primary-fg-color: #2f2620;          /* шапка: тёмный кофе */
+  --md-typeset-a-color: #d9a441;           /* ссылки: приглушённое золото */
+  --md-accent-fg-color: #e8b95a;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #ece5d8;
+}
+
+[data-md-color-scheme="slate"] .md-typeset blockquote {
+  border-left: 0.2rem solid #c9a227;
+  color: #b3a996;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background-color: #35291f;
+}
+
+[data-md-color-scheme="slate"] .md-typeset code {
+  background-color: #2d261e;
+}
