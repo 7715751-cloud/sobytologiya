@@ -1,8 +1,19 @@
-site_name: 'Immersive Event: книга о событийной культуре'
+site_name: Кейс-анализ События
+site_description: 'Книжная серия «Ивент-культура»: методология анализа и проектирования событий'
 site_url: https://7715751-cloud.github.io/book-immersive-event/
+
 theme:
   name: material
   language: ru
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  features:
+    - navigation.path
+
+extra_css:
+  - stylesheets/extra.css
 
 nav:
   - Каталог книг: index.md
