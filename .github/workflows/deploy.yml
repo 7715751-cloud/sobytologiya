@@ -31,8 +31,11 @@ jobs:
               *) if ls "$d"*.md > /dev/null 2>&1; then cp -r "$d" docs/; fi ;;
             esac
           done
-          if [ -f index.md ]; then
+             if [ -f index.md ]; then
             cp index.md docs/
+          fi
+          if [ -d stylesheets ]; then
+            cp -r stylesheets docs/
           fi
       - run: pip install mkdocs-material
       - run: mkdocs build
