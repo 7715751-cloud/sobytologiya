@@ -1,30 +1,17 @@
-name: Deploy MkDocs
-on:
-  push:
-    branches: [main]
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install mkdocs-material
-      - run: mkdocs build
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - run: |
+          mkdir -p docs/knizhnaya-seriya-ivent-kultura
+          if ls [0-9]*.md > /dev/null 2>&1; then
+            mv [0-9]*.md docs/knizhnaya-seriya-ivent-kultura/
+          fi
+          if [ -f README.md ]; then
+            cp README.md docs/knizhnaya-seriya-ivent-kultura/index.md
+          fi
+          for d in */; do
+            case "$d" in
+              .github/|docs/) ;;
+              *) if ls "$d"*.md > /dev/null 2>&1; then cp -r "$d" docs/; fi ;;
+            esac
+          done
+          if [ -f index.md ]; then
+            cp index.md docs/
+          fi
