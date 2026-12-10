@@ -1,5 +1,6 @@
 site_name: 'Immersive Event: книга о событийной культуре'
 site_url: https://7715751-cloud.github.io/book-immersive-event/
+docs_dir: '.'
 theme:
   name: material
   language: ru
