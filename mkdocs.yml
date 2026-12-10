@@ -2,9 +2,9 @@ site_name: Ивент-культура
 site_description: >
   Книжная серия о событийной культуре: как задумывать, проектировать
   и анализировать события — от методологии до разбора реальных кейсов.
-site_url: site_url: https://books.sobytologiya.ru/
-repo_url: https://github.com/7715751-cloud/book-immersive-event
-repo_name: 7715751-cloud/book-immersive-event
+site_url: https://books.sobytologiya.ru/
+repo_url: https://github.com/7715751-cloud/sobytologiya
+repo_name: 7715751-cloud/sobytologiya
 
 theme:
   name: material
