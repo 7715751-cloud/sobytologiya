@@ -1,7 +1,7 @@
 site_name: Ивент-культура
 site_description: >
-  Кейс-анализ События — структурно-феноменологический анализ события:
-  четыре слоя, двенадцать кейсов, десятки инструментов.
+  Книжная серия о событийной культуре: как задумывать, проектировать
+  и анализировать события — от методологии до разбора реальных кейсов.
 site_url: https://7715751-cloud.github.io/book-immersive-event/
 repo_url: https://github.com/7715751-cloud/book-immersive-event
 repo_name: 7715751-cloud/book-immersive-event
@@ -44,32 +44,33 @@ markdown_extensions:
 
 nav:
   - Главная: index.md
-  - О серии: knizhnaya-seriya-ivent-kultura/01-knizhnaya_seriya_ivent_kultura.md
-  - Введение: knizhnaya-seriya-ivent-kultura/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md
-  - Часть I. Как мыслить событием:
-      - Глава 1. Событие как текст: knizhnaya-seriya-ivent-kultura/03-glava_1_sobytie_kak_tekst.md
-      - Глава 2. Четырёхслойная модель: knizhnaya-seriya-ivent-kultura/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md
-  - Часть II. Применение на практике:
-      - Глава 3. Фокус. Кейсы: knizhnaya-seriya-ivent-kultura/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md
-      - Глава 4. Мультидисциплинарный взгляд: knizhnaya-seriya-ivent-kultura/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md
-  - Часть III. Конфликт и язык события:
-      - Глава 5. Природа конфликта: knizhnaya-seriya-ivent-kultura/07-glava_5_priroda_konflikta_v_sobytii.md
-      - Глава 6. Проблема точности: knizhnaya-seriya-ivent-kultura/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md
-  - Часть IV. Инструментарий:
-      - Глава 7. Системно-целевой анализ: knizhnaya-seriya-ivent-kultura/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md
-      - Глава 8. Драматургический анализ: knizhnaya-seriya-ivent-kultura/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md
-      - Глава 9. Феноменологическое проектирование: knizhnaya-seriya-ivent-kultura/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md
-      - Глава 10. Сборка события: knizhnaya-seriya-ivent-kultura/12-glava_10_sborka_sobytiya.md
-  - Часть V. Двенадцать кейсов:
-      - Китайский Новый год. Четыре императора: knizhnaya-seriya-ivent-kultura/13-kitajskij_novyj_god_chetyre_imperatora.md
-      - Шоу «Смелый Ашан»: knizhnaya-seriya-ivent-kultura/14-shou_smelyj_ashan.md
-      - «1001 ночь»: knizhnaya-seriya-ivent-kultura/15-1001_noch.md
-      - Приключения французов в Москве: knizhnaya-seriya-ivent-kultura/16-priklyucheniya_frantsuzov_v_moskve.md
-      - Счастливая монетка: knizhnaya-seriya-ivent-kultura/17-schastlivaya_monetka.md
-      - «Люциус» — мультисенсорное шоу: knizhnaya-seriya-ivent-kultura/18-lyutsius_multisensortnoe_shou.md
-      - Стиляги на дне рождения: knizhnaya-seriya-ivent-kultura/19-stilyagi_na_dne_rozhdeniya.md
-      - История хранителей короны: knizhnaya-seriya-ivent-kultura/20-istoriya_hranitelej_korony.md
-      - Гастроужин «Сад земных наслаждений»: knizhnaya-seriya-ivent-kultura/21-gastrouzhin_sad_zemnyh_naslazhdenij.md
-      - Клиентский вечер «Четыре комнаты»: knizhnaya-seriya-ivent-kultura/22-klientskij_vecher_chetyre_komnaty.md
-      - «Новые Мастер и Маргарита»: knizhnaya-seriya-ivent-kultura/23-novye_master_i_margarita.md
-      - Прогулка с маньяком: knizhnaya-seriya-ivent-kultura/24-progulka_s_manyakom.md
+  - Книга «Кейс-анализ события»:
+      - О серии «Ивент-культура»: knizhnaya-seriya-ivent-kultura/01-knizhnaya_seriya_ivent_kultura.md
+      - Введение: knizhnaya-seriya-ivent-kultura/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md
+      - Часть I. Как мыслить событием:
+          - Глава 1. Событие как текст: knizhnaya-seriya-ivent-kultura/03-glava_1_sobytie_kak_tekst.md
+          - Глава 2. Четырёхслойная модель: knizhnaya-seriya-ivent-kultura/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md
+      - Часть II. Применение на практике:
+          - Глава 3. Фокус. Кейсы: knizhnaya-seriya-ivent-kultura/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md
+          - Глава 4. Мультидисциплинарный взгляд: knizhnaya-seriya-ivent-kultura/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md
+      - Часть III. Конфликт и язык события:
+          - Глава 5. Природа конфликта: knizhnaya-seriya-ivent-kultura/07-glava_5_priroda_konflikta_v_sobytii.md
+          - Глава 6. Проблема точности: knizhnaya-seriya-ivent-kultura/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md
+      - Часть IV. Инструментарий:
+          - Глава 7. Системно-целевой анализ: knizhnaya-seriya-ivent-kultura/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md
+          - Глава 8. Драматургический анализ: knizhnaya-seriya-ivent-kultura/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md
+          - Глава 9. Феноменологическое проектирование: knizhnaya-seriya-ivent-kultura/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md
+          - Глава 10. Сборка события: knizhnaya-seriya-ivent-kultura/12-glava_10_sborka_sobytiya.md
+      - Часть V. Двенадцать кейсов:
+          - Китайский Новый год. Четыре императора: knizhnaya-seriya-ivent-kultura/13-kitajskij_novyj_god_chetyre_imperatora.md
+          - Шоу «Смелый Ашан»: knizhnaya-seriya-ivent-kultura/14-shou_smelyj_ashan.md
+          - «1001 ночь»: knizhnaya-seriya-ivent-kultura/15-1001_noch.md
+          - Приключения французов в Москве: knizhnaya-seriya-ivent-kultura/16-priklyucheniya_frantsuzov_v_moskve.md
+          - Счастливая монетка: knizhnaya-seriya-ivent-kultura/17-schastlivaya_monetka.md
+          - «Люциус» — мультисенсорное шоу: knizhnaya-seriya-ivent-kultura/18-lyutsius_multisensortnoe_shou.md
+          - Стиляги на дне рождения: knizhnaya-seriya-ivent-kultura/19-stilyagi_na_dne_rozhdeniya.md
+          - История хранителей короны: knizhnaya-seriya-ivent-kultura/20-istoriya_hranitelej_korony.md
+          - Гастроужин «Сад земных наслаждений»: knizhnaya-seriya-ivent-kultura/21-gastrouzhin_sad_zemnyh_naslazhdenij.md
+          - Клиентский вечер «Четыре комнаты»: knizhnaya-seriya-ivent-kultura/22-klientskij_vecher_chetyre_komnaty.md
+          - «Новые Мастер и Маргарита»: knizhnaya-seriya-ivent-kultura/23-novye_master_i_margarita.md
+          - Прогулка с маньяком: knizhnaya-seriya-ivent-kultura/24-progulka_s_manyakom.md
