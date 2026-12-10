@@ -1,27 +1,5 @@
-site_name: Ивент-культура
-site_url: https://immersive-event.ru/books/
-nav:
-  - О серии: 01-knizhnaya_seriya_ivent_kultura.md
-  - Введение: 02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md
-  - Глава 1. Событие как текст: 03-glava_1_sobytie_kak_tekst.md
-  - Глава 2. Четырёхслойная аналитическая модель: 04-glava_2_chetyrehslojnaya_analiticheskaya_model.md
-  - Глава 3. Фокус-кейс «1001 ночь»: превращаем страх гостей в увлечение: 05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md
-  - Глава 4. Анализ под разными углами: мультидисциплинарная верификация: 06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md
-  - Глава 5. Природа конфликта в событии: 07-glava_5_priroda_konflikta_v_sobytii.md
-  - Глава 6. Проблема точности в профессии, построенной на впечатлениях: 08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md
-  - Глава 7. Рабочие инструменты системно-целевого анализа: 09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md
-  - Глава 8. Инструментарий драматургического анализа и синтеза: 10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md
-  - Глава 9. Инструменты феноменологического проектирования: 11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md
-  - Глава 10. Сборка события: 12-glava_10_sborka_sobytiya.md
-  - Кейс 1. Китайский Новый год: четыре императора: 13-kitajskij_novyj_god_chetyre_imperatora.md
-  - Кейс 2. Шоу «Смелый Ашан»: 14-shou_smelyj_ashan.md
-  - Кейс 3. «1001 ночь»: 15-1001_noch.md
-  - Кейс 4. Приключения французов в Москве: 16-priklyucheniya_frantsuzov_v_moskve.md
-  - Кейс 5. Счастливая монетка: 17-schastlivaya_monetka.md
-  - Кейс 6. Люциус: мультисенсорное шоу: 18-lyutsius_multisensortnoe_shou.md
-  - Кейс 7. Стиляги на дне рождения: 19-stilyagi_na_dne_rozhdeniya.md
-  - Кейс 8. История хранителей короны: 20-istoriya_hranitelej_korony.md
-  - Кейс 9. Гастроужин «Сад земных наслаждений»: 21-gastrouzhin_sad_zemnyh_naslazhdenij.md
-  - Кейс 10. Клиентский вечер «Четыре комнаты»: 22-klientskij_vecher_chetyre_komnaty.md
-  - Кейс 11. Новый «Мастер и Маргарита»: 23-novye_master_i_margarita.md
-  - Кейс 12. Прогулка с маньяком: 24-progulka_s_manyakom.md
+site_name: 'Immersive Event: книга о событийной культуре'
+site_url: https://7715751-cloud.github.io/book-immersive-event/
+theme:
+  name: material
+  language: ru
