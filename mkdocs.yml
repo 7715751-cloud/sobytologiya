@@ -19,83 +19,84 @@ copyright: >
   служебные файлы сборки — MIT.
 
 # === Навигация ===
+# Без обёртки «Книги»: книги — элементы верхнего уровня.
+# В сайдбаре это выглядит как список книг; клик по книге
+# раскрывает её оглавление (благодаря navigation.indexes
+# и отсутствию navigation.expand).
 # Названия с двоеточиями — в кавычках, иначе YAML падает.
-# Один таб «Книги»: index.md — его лендинг (каталог книг),
-# внутри — две книги с полными оглавлениями.
 nav:
-  - Книги:
-      - Все книги: index.md
+  - Главная: index.md
 
-      - Кейс-анализ события:
-          - О книге: "kejs-analiz-sobytiya/index.md"
-          - «Ивент-культура»: "kejs-analiz-sobytiya/01-knizhnaya_seriya_ivent_kultura.md"
-          - Введение: "kejs-analiz-sobytiya/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md"
-          - Часть I. Как мыслить событием:
-              - Глава 1. Событие как текст: "kejs-analiz-sobytiya/03-glava_1_sobytie_kak_tekst.md"
-              - Глава 2. Четырёхслойная модель: "kejs-analiz-sobytiya/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md"
-          - Часть II. Применение модели на практике:
-              - "Глава 3. Фокус «Кейс»: «1001 ночь»": "kejs-analiz-sobytiya/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md"
-              - Глава 4. Анализ под разными углами: "kejs-analiz-sobytiya/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md"
-          - Часть III. Конфликт:
-              - Глава 5. Природа конфликта в событии: "kejs-analiz-sobytiya/07-glava_5_priroda_konflikta_v_sobytii.md"
-              - Глава 6. Проблема точности: "kejs-analiz-sobytiya/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md"
-          - Часть IV. Инструментарий:
-              - Глава 7. Системно-целевой анализ: "kejs-analiz-sobytiya/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md"
-              - Глава 8. Драматургический анализ и синтез: "kejs-analiz-sobytiya/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md"
-              - Глава 9. Феноменологическое проектирование: "kejs-analiz-sobytiya/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md"
-              - Глава 10. Сборка события: "kejs-analiz-sobytiya/12-glava_10_sborka_sobytiya.md"
-          - Часть V. Разбор 12 кейсов:
-              - «Четыре императора»: "kejs-analiz-sobytiya/13-kitajskij_novyj_god_chetyre_imperatora.md"
-              - «Смелый Ашан»: "kejs-analiz-sobytiya/14-shou_smelyj_ashan.md"
-              - «1001 ночь»: "kejs-analiz-sobytiya/15-1001_noch.md"
-              - Приключения французов в Москве: "kejs-analiz-sobytiya/16-priklyucheniya_frantsuzov_v_moskve.md"
-              - «Счастливая монетка»: "kejs-analiz-sobytiya/17-schastlivaya_monetka.md"
-              - «Люциус»: "kejs-analiz-sobytiya/18-lyutsius_multisensortnoe_shou.md"
-              - «Стиляги» на дне рождения: "kejs-analiz-sobytiya/19-stilyagi_na_dne_rozhdeniya.md"
-              - «История хранителей короны»: "kejs-analiz-sobytiya/20-istoriya_hranitelej_korony.md"
-              - Гастроужин «Сад земных наслаждений»: "kejs-analiz-sobytiya/21-gastrouzhin_sad_zemnyh_naslazhdenij.md"
-              - «Четыре комнаты»: "kejs-analiz-sobytiya/22-klientskij_vecher_chetyre_komnaty.md"
-              - «Новые Мастер и Маргарита»: "kejs-analiz-sobytiya/23-novye_master_i_margarita.md"
-              - «Прогулка с маньяком»: "kejs-analiz-sobytiya/24-progulka_s_manyakom.md"
+  - Кейс-анализ события:
+      - О книге: "kejs-analiz-sobytiya/index.md"
+      - «Ивент-культура»: "kejs-analiz-sobytiya/01-knizhnaya_seriya_ivent_kultura.md"
+      - Введение: "kejs-analiz-sobytiya/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md"
+      - Часть I. Как мыслить событием:
+          - Глава 1. Событие как текст: "kejs-analiz-sobytiya/03-glava_1_sobytie_kak_tekst.md"
+          - Глава 2. Четырёхслойная модель: "kejs-analiz-sobytiya/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md"
+      - Часть II. Применение модели на практике:
+          - "Глава 3. Фокус «Кейс»: «1001 ночь»": "kejs-analiz-sobytiya/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md"
+          - Глава 4. Анализ под разными углами: "kejs-analiz-sobytiya/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md"
+      - Часть III. Конфликт:
+          - Глава 5. Природа конфликта в событии: "kejs-analiz-sobytiya/07-glava_5_priroda_konflikta_v_sobytii.md"
+          - Глава 6. Проблема точности: "kejs-analiz-sobytiya/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md"
+      - Часть IV. Инструментарий:
+          - Глава 7. Системно-целевой анализ: "kejs-analiz-sobytiya/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md"
+          - Глава 8. Драматургический анализ и синтез: "kejs-analiz-sobytiya/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md"
+          - Глава 9. Феноменологическое проектирование: "kejs-analiz-sobytiya/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md"
+          - Глава 10. Сборка события: "kejs-analiz-sobytiya/12-glava_10_sborka_sobytiya.md"
+      - Часть V. Разбор 12 кейсов:
+          - «Четыре императора»: "kejs-analiz-sobytiya/13-kitajskij_novyj_god_chetyre_imperatora.md"
+          - «Смелый Ашан»: "kejs-analiz-sobytiya/14-shou_smelyj_ashan.md"
+          - «1001 ночь»: "kejs-analiz-sobytiya/15-1001_noch.md"
+          - Приключения французов в Москве: "kejs-analiz-sobytiya/16-priklyucheniya_frantsuzov_v_moskve.md"
+          - «Счастливая монетка»: "kejs-analiz-sobytiya/17-schastlivaya_monetka.md"
+          - «Люциус»: "kejs-analiz-sobytiya/18-lyutsius_multisensortnoe_shou.md"
+          - «Стиляги» на дне рождения: "kejs-analiz-sobytiya/19-stilyagi_na_dne_rozhdeniya.md"
+          - «История хранителей короны»: "kejs-analiz-sobytiya/20-istoriya_hranitelej_korony.md"
+          - Гастроужин «Сад земных наслаждений»: "kejs-analiz-sobytiya/21-gastrouzhin_sad_zemnyh_naslazhdenij.md"
+          - «Четыре комнаты»: "kejs-analiz-sobytiya/22-klientskij_vecher_chetyre_komnaty.md"
+          - «Новые Мастер и Маргарита»: "kejs-analiz-sobytiya/23-novye_master_i_margarita.md"
+          - «Прогулка с маньяком»: "kejs-analiz-sobytiya/24-progulka_s_manyakom.md"
 
-      - Метафора, смысл, сюжет, результат:
-          - О книге: "metafora-smysl-syuzhet-rezultat/index.md"
-          - О чём на самом деле эта книга: "metafora-smysl-syuzhet-rezultat/01-o-chem-na-samom-dele-eta-kniga.md"
-          - Зачем ивенту результат: "metafora-smysl-syuzhet-rezultat/02-zachem-iventu-rezultat.md"
-          - Часть I. Бриф и контекст:
-              - "Глава 1. Бриф — это только верхушка айсберга": "metafora-smysl-syuzhet-rezultat/03-glava-1-brif-eto-tolko-verhushka-aysberga.md"
-              - "Глава 2. Стейкхолдеры: карта их интересов и скрытых напряжений": "metafora-smysl-syuzhet-rezultat/04-glava-2-steykholdery-karta-ih-interesov-i-skrytyh-napryazhen.md"
-              - "Глава 3. Феноменология восприятия гостя": "metafora-smysl-syuzhet-rezultat/05-glava-3-fenomenologiya-vospriyatiya-gostya-chto-na-samom-del.md"
-              - "Глава 4. Аудитория": "metafora-smysl-syuzhet-rezultat/06-glava-4-auditoriya.md"
-          - Часть II. От проблемы к идее:
-              - "Глава 5. Диагноз события: формулируем сущностную задачу": "metafora-smysl-syuzhet-rezultat/07-glava-5-diagnoz-sobytiya-formuliruem-suschnostnuyu-zadachu.md"
-              - "Глава 6. Где обитают инсайты": "metafora-smysl-syuzhet-rezultat/08-glava-6-gde-obitayut-insayty.md"
-              - "Глава 7. Превращаем проблему в идею": "metafora-smysl-syuzhet-rezultat/09-glava-7-prevraschaem-problemu-v-ideyu.md"
-              - "Глава 8. Проверка инсайта на прочность": "metafora-smysl-syuzhet-rezultat/10-glava-8-proverka-insayta-na-prochnost.md"
-          - Часть III. Метафора и сюжет:
-              - "Глава 9. Что такое метафора и почему она работает": "metafora-smysl-syuzhet-rezultat/11-glava-9-chto-takoe-metafora-i-pochemu-ona-rabotaet.md"
-              - "Глава 10. От инсайта к метафоре: пошаговый алгоритм": "metafora-smysl-syuzhet-rezultat/12-glava-10-ot-insayta-k-metafore-poshagovyy-algoritm.md"
-              - "Глава 11. Нарративно-символические пружины: классификация": "metafora-smysl-syuzhet-rezultat/13-glava-11-narrativno-simvolicheskie-pruzhiny-klassifikaciya.md"
-              - "Глава 12. Теория Айсберга в действии: как работать с подтекстом": "metafora-smysl-syuzhet-rezultat/14-glava-12-teoriya-aysberga-v-deystvii-kak-rabotat-s-podteksto.md"
-              - "Глава 13. Универсальные сюжеты ивентов": "metafora-smysl-syuzhet-rezultat/15-glava-13-universalnye-syuzhety-iventov.md"
-          - Часть IV. Формат и защита:
-              - "Глава 14. Формат — это не просто «как мы проведём время»": "metafora-smysl-syuzhet-rezultat/16-glava-14-format-eto-ne-prosto-kak-my-provedem-vremya.md"
-              - "Глава 15. Типология форматов и их особенности": "metafora-smysl-syuzhet-rezultat/17-glava-15-tipologiya-formatov-i-ih-osobennosti.md"
-              - "Глава 16. Форматы для разных событий: от свадьбы до конференции": "metafora-smysl-syuzhet-rezultat/18-glava-16-formaty-dlya-raznyh-sobytiy-ot-svadby-do-konferenci.md"
-              - "Глава 17. От метафоры — к истории, которую должны купить": "metafora-smysl-syuzhet-rezultat/19-glava-17-ot-metafory-k-istorii-kotoruyu-dolzhny-kupit.md"
-              - "Глава 18. Защита — это тоже спектакль": "metafora-smysl-syuzhet-rezultat/20-glava-18-zaschita-eto-tozhe-spektakl.md"
-              - "Глава 19. Искусство создания впечатляющей презентации": "metafora-smysl-syuzhet-rezultat/21-glava-19-iskusstvo-sozdaniya-vpechatlyayuschey-prezentacii.md"
-              - "Глава 20. Визуализация концепции": "metafora-smysl-syuzhet-rezultat/22-glava-20-vizualizaciya-koncepcii.md"
-              - "Глава 21. Говорим на языке заказчика": "metafora-smysl-syuzhet-rezultat/23-glava-21-govorim-na-yazyke-zakazchika.md"
-              - "Глава 22. Работа с возражениями, или Как сохранить самообладание": "metafora-smysl-syuzhet-rezultat/24-glava-22-rabota-s-vozrazheniyami-ili-kak-sohranit-samooblada.md"
-              - "Глава 23. Техника предварительного согласия": "metafora-smysl-syuzhet-rezultat/25-glava-23-tehnika-predvaritelnogo-soglasiya.md"
-              - "Глава 24. После защиты: работа с обратной связью": "metafora-smysl-syuzhet-rezultat/26-glava-24-posle-zaschity-rabota-s-obratnoy-svyazyu.md"
-          - Часть V. Команда и процесс:
-              - "Глава 25. Как построить креативный процесс в агентстве": "metafora-smysl-syuzhet-rezultat/27-glava-25-kak-postroit-kreativnyy-process-v-agentstve.md"
-              - "Глава 26. Как растить креативную команду": "metafora-smysl-syuzhet-rezultat/28-glava-26-kak-rastit-kreativnuyu-komandu.md"
-          - Приложение:
-              - "Драматургия бизнес": "metafora-smysl-syuzhet-rezultat/29-prilozhenie-dramaturgiya-biznes.md"
-          - "Заключение. Идея, которую купили — это только начало": "metafora-smysl-syuzhet-rezultat/30-zaklyuchenie-ideya-kotoruyu-kupili-eto-tolko-nachalo.md"
+  - Метафора, смысл, сюжет, результат:
+      - О книге: "metafora-smysl-syuzhet-rezultat/index.md"
+      - О чём на самом деле эта книга: "metafora-smysl-syuzhet-rezultat/01-o-chem-na-samom-dele-eta-kniga.md"
+      - Зачем ивенту результат: "metafora-smysl-syuzhet-rezultat/02-zachem-iventu-rezultat.md"
+      - Часть I. Бриф и контекст:
+          - "Глава 1. Бриф — это только верхушка айсберга": "metafora-smysl-syuzhet-rezultat/03-glava-1-brif-eto-tolko-verhushka-aysberga.md"
+          - "Глава 2. Стейкхолдеры: карта их интересов и скрытых напряжений": "metafora-smysl-syuzhet-rezultat/04-glava-2-steykholdery-karta-ih-interesov-i-skrytyh-napryazhen.md"
+          - "Глава 3. Феноменология восприятия гостя": "metafora-smysl-syuzhet-rezultat/05-glava-3-fenomenologiya-vospriyatiya-gostya-chto-na-samom-del.md"
+          - "Глава 4. Аудитория": "metafora-smysl-syuzhet-rezultat/06-glava-4-auditoriya.md"
+      - Часть II. От проблемы к идее:
+          - "Глава 5. Диагноз события: формулируем сущностную задачу": "metafora-smysl-syuzhet-rezultat/07-glava-5-diagnoz-sobytiya-formuliruem-suschnostnuyu-zadachu.md"
+          - "Глава 6. Где обитают инсайты": "metafora-smysl-syuzhet-rezultat/08-glava-6-gde-obitayut-insayty.md"
+          - "Глава 7. Превращаем проблему в идею": "metafora-smysl-syuzhet-rezultat/09-glava-7-prevraschaem-problemu-v-ideyu.md"
+          - "Глава 8. Проверка инсайта на прочность": "metafora-smysl-syuzhet-rezultat/10-glava-8-proverka-insayta-na-prochnost.md"
+      - Часть III. Метафора и сюжет:
+          - "Глава 9. Что такое метафора и почему она работает": "metafora-smysl-syuzhet-rezultat/11-glava-9-chto-takoe-metafora-i-pochemu-ona-rabotaet.md"
+          - "Глава 10. От инсайта к метафоре: пошаговый алгоритм": "metafora-smysl-syuzhet-rezultat/12-glava-10-ot-insayta-k-metafore-poshagovyy-algoritm.md"
+          - "Глава 11. Нарративно-символические пружины: классификация": "metafora-smysl-syuzhet-rezultat/13-glava-11-narrativno-simvolicheskie-pruzhiny-klassifikaciya.md"
+          - "Глава 12. Теория Айсберга в действии: как работать с подтекстом": "metafora-smysl-syuzhet-rezultat/14-glava-12-teoriya-aysberga-v-deystvii-kak-rabotat-s-podteksto.md"
+          - "Глава 13. Универсальные сюжеты ивентов": "metafora-smysl-syuzhet-rezultat/15-glava-13-universalnye-syuzhety-iventov.md"
+      - Часть IV. Формат и защита:
+          - "Глава 14. Формат — это не просто «как мы проведём время»": "metafora-smysl-syuzhet-rezultat/16-glava-14-format-eto-ne-prosto-kak-my-provedem-vremya.md"
+          - "Глава 15. Типология форматов и их особенности": "metafora-smysl-syuzhet-rezultat/17-glava-15-tipologiya-formatov-i-ih-osobennosti.md"
+          - "Глава 16. Форматы для разных событий: от свадьбы до конференции": "metafora-smysl-syuzhet-rezultat/18-glava-16-formaty-dlya-raznyh-sobytiy-ot-svadby-do-konferenci.md"
+          - "Глава 17. От метафоры — к истории, которую должны купить": "metafora-smysl-syuzhet-rezultat/19-glava-17-ot-metafory-k-istorii-kotoruyu-dolzhny-kupit.md"
+          - "Глава 18. Защита — это тоже спектакль": "metafora-smysl-syuzhet-rezultat/20-glava-18-zaschita-eto-tozhe-spektakl.md"
+          - "Глава 19. Искусство создания впечатляющей презентации": "metafora-smysl-syuzhet-rezultat/21-glava-19-iskusstvo-sozdaniya-vpechatlyayuschey-prezentacii.md"
+          - "Глава 20. Визуализация концепции": "metafora-smysl-syuzhet-rezultat/22-glava-20-vizualizaciya-koncepcii.md"
+          - "Глава 21. Говорим на языке заказчика": "metafora-smysl-syuzhet-rezultat/23-glava-21-govorim-na-yazyke-zakazchika.md"
+          - "Глава 22. Работа с возражениями, или Как сохранить самообладание": "metafora-smysl-syuzhet-rezultat/24-glava-22-rabota-s-vozrazheniyami-ili-kak-sohranit-samooblada.md"
+          - "Глава 23. Техника предварительного согласия": "metafora-smysl-syuzhet-rezultat/25-glava-23-tehnika-predvaritelnogo-soglasiya.md"
+          - "Глава 24. После защиты: работа с обратной связью": "metafora-smysl-syuzhet-rezultat/26-glava-24-posle-zaschity-rabota-s-obratnoy-svyazyu.md"
+      - Часть V. Команда и процесс:
+          - "Глава 25. Как построить креативный процесс в агентстве": "metafora-smysl-syuzhet-rezultat/27-glava-25-kak-postroit-kreativnyy-process-v-agentstve.md"
+          - "Глава 26. Как растить креативную команду": "metafora-smysl-syuzhet-rezultat/28-glava-26-kak-rastit-kreativnuyu-komandu.md"
+      - Приложение:
+          - "Драматургия бизнес": "metafora-smysl-syuzhet-rezultat/29-prilozhenie-dramaturgiya-biznes.md"
+      - "Заключение. Идея, которую купили — это только начало": "metafora-smysl-syuzhet-rezultat/30-zaklyuchenie-ideya-kotoruyu-kupili-eto-tolko-nachalo.md"
 
 # === Оформление ===
 theme:
@@ -111,12 +112,11 @@ theme:
         icon: material/weather-sunny
         name: Светлая тема
   features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.expand
+    # Без tabs: навигация живёт в боковой панели,
+    # а не в шапке. Клик по книге раскрывает её оглавление.
+    - navigation.indexes
     - navigation.top
     - navigation.footer
-    - navigation.indexes
     - search.highlight
     - search.suggest
     - content.code.copy
