@@ -11,7 +11,6 @@ repo_name: 7715751-cloud/sobytologiya
 repo_url: https://github.com/7715751-cloud/sobytologiya
 
 # === Источник страниц ===
-# Корень серии: внутри — по папке на каждую книгу
 docs_dir: knizhnaya-seriya-ivent-kultura
 
 # === Правовая строка в подвале сайта ===
@@ -19,41 +18,40 @@ copyright: >
   © 2026 Андрей Кугаевский. Тексты — CC BY-NC-ND 4.0.
 
 # === Навигация ===
-# Для новой книги: скопировать блок "- Название книги:" и заменить
-# имена папки и файлов на реальные.
+# Названия с двоеточиями — в кавычках, иначе YAML падает.
 nav:
   - Главная: index.md
   - Книги:
       - Кейс-анализ события:
-          - «Ивент-культура»: kejs-analiz-sobytiya/01-knizhnaya_seriya_ivent_kultura.md
-          - Введение: kejs-analiz-sobytiya/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md
+          - «Ивент-культура»: "kejs-analiz-sobytiya/01-knizhnaya_seriya_ivent_kultura.md"
+          - Введение: "kejs-analiz-sobytiya/02-vvedenie_granitsy_moego_yazyka_oznachayut_granitsy_moego_mir.md"
           - Часть I. Как мыслить событием:
-              - Глава 1. Событие как текст: kejs-analiz-sobytiya/03-glava_1_sobytie_kak_tekst.md
-              - Глава 2. Четырёхслойная модель: kejs-analiz-sobytiya/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md
+              - Глава 1. Событие как текст: "kejs-analiz-sobytiya/03-glava_1_sobytie_kak_tekst.md"
+              - Глава 2. Четырёхслойная модель: "kejs-analiz-sobytiya/04-glava_2_chetyrehslojnaya_analiticheskaya_model.md"
           - Часть II. Применение модели на практике:
-              - Глава 3. Фокус «Кейс»: «1001 ночь»: kejs-analiz-sobytiya/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md
-              - Глава 4. Анализ под разными углами: kejs-analiz-sobytiya/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md
+              - "Глава 3. Фокус «Кейс»: «1001 ночь»": "kejs-analiz-sobytiya/05-glava_3_fokus_kejs_1001_noch_prevraschaem_strah_gostej_v_uvl.md"
+              - Глава 4. Анализ под разными углами: "kejs-analiz-sobytiya/06-glava_4_analiz_pod_raznymi_uglami_multidistsiplinarnaya_veri.md"
           - Часть III. Конфликт:
-              - Глава 5. Природа конфликта в событии: kejs-analiz-sobytiya/07-glava_5_priroda_konflikta_v_sobytii.md
-              - Глава 6. Проблема точности: kejs-analiz-sobytiya/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md
+              - Глава 5. Природа конфликта в событии: "kejs-analiz-sobytiya/07-glava_5_priroda_konflikta_v_sobytii.md"
+              - Глава 6. Проблема точности: "kejs-analiz-sobytiya/08-glava_6_problema_tochnosti_v_professii_postroennoj_na_vpecha.md"
           - Часть IV. Инструментарий:
-              - Глава 7. Системно-целевой анализ: kejs-analiz-sobytiya/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md
-              - Глава 8. Драматургический анализ и синтез: kejs-analiz-sobytiya/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md
-              - Глава 9. Феноменологическое проектирование: kejs-analiz-sobytiya/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md
-              - Глава 10. Сборка события: kejs-analiz-sobytiya/12-glava_10_sborka_sobytiya.md
+              - Глава 7. Системно-целевой анализ: "kejs-analiz-sobytiya/09-glava_7_rabochie_instrumenty_sistemno_tselevogo_analiza.md"
+              - Глава 8. Драматургический анализ и синтез: "kejs-analiz-sobytiya/10-glava_8_instrumentarij_dramaturgicheskogo_analiza_i_sinteza.md"
+              - Глава 9. Феноменологическое проектирование: "kejs-analiz-sobytiya/11-glava_9_instrumenty_fenomenologicheskogo_proektirovaniya.md"
+              - Глава 10. Сборка события: "kejs-analiz-sobytiya/12-glava_10_sborka_sobytiya.md"
           - Часть V. Разбор 12 кейсов:
-              - «Четыре императора»: kejs-analiz-sobytiya/13-kitajskij_novyj_god_chetyre_imperatora.md
-              - «Смелый Ашан»: kejs-analiz-sobytiya/14-shou_smelyj_ashan.md
-              - «1001 ночь»: kejs-analiz-sobytiya/15-1001_noch.md
-              - Приключения французов в Москве: kejs-analiz-sobytiya/16-priklyucheniya_frantsuzov_v_moskve.md
-              - «Счастливая монетка»: kejs-analiz-sobytiya/17-schastlivaya_monetka.md
-              - «Люциус»: kejs-analiz-sobytiya/18-lyutsius_multisensortnoe_shou.md
-              - «Стиляги» на дне рождения: kejs-analiz-sobytiya/19-stilyagi_na_dne_rozhdeniya.md
-              - «История хранителей короны»: kejs-analiz-sobytiya/20-istoriya_hranitelej_korony.md
-              - Гастроужин «Сад земных наслаждений»: kejs-analiz-sobytiya/21-gastrouzhin_sad_zemnyh_naslazhdenij.md
-              - «Четыре комнаты»: kejs-analiz-sobytiya/22-klientskij_vecher_chetyre_komnaty.md
-              - «Новые Мастер и Маргарита»: kejs-analiz-sobytiya/23-novye_master_i_margarita.md
-              - «Прогулка с маньяком»: kejs-analiz-sobytiya/24-progulka_s_manyakom.md
+              - «Четыре императора»: "kejs-analiz-sobytiya/13-kitajskij_novyj_god_chetyre_imperatora.md"
+              - «Смелый Ашан»: "kejs-analiz-sobytiya/14-shou_smelyj_ashan.md"
+              - «1001 ночь»: "kejs-analiz-sobytiya/15-1001_noch.md"
+              - Приключения французов в Москве: "kejs-analiz-sobytiya/16-priklyucheniya_frantsuzov_v_moskve.md"
+              - «Счастливая монетка»: "kejs-analiz-sobytiya/17-schastlivaya_monetka.md"
+              - «Люциус»: "kejs-analiz-sobytiya/18-lyutsius_multisensortnoe_shou.md"
+              - «Стиляги» на дне рождения: "kejs-analiz-sobytiya/19-stilyagi_na_dne_rozhdeniya.md"
+              - «История хранителей короны»: "kejs-analiz-sobytiya/20-istoriya_hranitelej_korony.md"
+              - Гастроужин «Сад земных наслаждений»: "kejs-analiz-sobytiya/21-gastrouzhin_sad_zemnyh_naslazhdenij.md"
+              - «Четыре комнаты»: "kejs-analiz-sobytiya/22-klientskij_vecher_chetyre_komnaty.md"
+              - «Новые Мастер и Маргарита»: "kejs-analiz-sobytiya/23-novye_master_i_margarita.md"
+              - «Прогулка с маньяком»: "kejs-analiz-sobytiya/24-progulka_s_manyakom.md"
 
 # === Оформление ===
 theme:
