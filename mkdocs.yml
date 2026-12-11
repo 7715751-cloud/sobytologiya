@@ -111,13 +111,13 @@ nav:
           - Глава 7. Цикл деавторизации и переосмысления: "fenomenologiya-vospriyatiya-gostya/08-glava-7.md"
           - Глава 8. Пиковые переживания гостя: "fenomenologiya-vospriyatiya-gostya/09-glava-8.md"
           - Глава 9. Нарративная идентичность гостя: "fenomenologiya-vospriyatiya-gostya/10-glava-9.md"
-      - Часть IV. Феноменология форматов:
-          - Феноменология форматов: "fenomenologiya-vospriyatiya-gostya/11-formaty.md"
+      - Часть IV. Практикум и прикладные модели:
+          - Глава 10. Феноменология форматов: "fenomenologiya-vospriyatiya-gostya/11-formaty.md"
           - Глава 11. Инструменты для дизайна сопереживания: "fenomenologiya-vospriyatiya-gostya/12-glava-11.md"
           - Глава 12. Методы исследования опыта гостя: "fenomenologiya-vospriyatiya-gostya/13-glava-12.md"
       - Приложения:
           - Приложения. Глоссарий: "fenomenologiya-vospriyatiya-gostya/14-glossary.md"
-          - Кейс Immersive-Event. «Голос Ашана»: "fenomenologiya-vospriyatiya-gostya/15-kejs.md"
+          - "Кейс Immersive-Event. «Голос Ашана»": "fenomenologiya-vospriyatiya-gostya/15-kejs.md"
 
 # === Оформление ===
 theme:
