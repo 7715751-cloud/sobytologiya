@@ -119,6 +119,40 @@ nav:
           - Приложения. Глоссарий: "fenomenologiya-vospriyatiya-gostya/14-glossary.md"
           - "Кейс Immersive-Event. «Голос Ашана»": "fenomenologiya-vospriyatiya-gostya/15-kejs.md"
 
+  - Гастрономический трактат о Вкусах:
+      - О книге: "gastronomicheskiy-traktat-o-vkusah/index.md"
+      - Повар, который философствует на тарелке: "gastronomicheskiy-traktat-o-vkusah/preface.md"
+      - Введение: "gastronomicheskiy-traktat-o-vkusah/introduction.md"
+      - Часть I. Философия и физиология вкуса:
+          - Часть I. Философия и физиология вкуса: "gastronomicheskiy-traktat-o-vkusah/part-1.md"
+          - Глава 1. Что такое вкус?: "gastronomicheskiy-traktat-o-vkusah/ch-01.md"
+          - Глава 2. Чувства и вкус: "gastronomicheskiy-traktat-o-vkusah/ch-02.md"
+          - Глава 3. Семиотика гастрономического опыта: "gastronomicheskiy-traktat-o-vkusah/ch-03.md"
+          - Глава 4. Феноменология гастрономического опыта гостя: "gastronomicheskiy-traktat-o-vkusah/ch-04.md"
+          - Глава 5. Растительный интеллект и философия вкуса: "gastronomicheskiy-traktat-o-vkusah/ch-05.md"
+          - Глава 6. Трактат Брийя-Саварена и современность: "gastronomicheskiy-traktat-o-vkusah/ch-06.md"
+      - Часть II. Драматургия вкуса:
+          - Часть II. Драматургия вкуса: "gastronomicheskiy-traktat-o-vkusah/part-2.md"
+          - Глава 7. Блюдо как драматургическое произведение: "gastronomicheskiy-traktat-o-vkusah/ch-07.md"
+          - "Глава 8. Инварианты гастрономической драматургии: гастрономические пружины": "gastronomicheskiy-traktat-o-vkusah/ch-08.md"
+          - Глава 9. Гастрономический сторителлинг: "gastronomicheskiy-traktat-o-vkusah/ch-09.md"
+          - "Глава 10. Гастрокритицизм: четыре грани еды в искусстве": "gastronomicheskiy-traktat-o-vkusah/ch-10.md"
+          - Глава 11. Гастрономические метафоры в межкультурных событиях: "gastronomicheskiy-traktat-o-vkusah/ch-11.md"
+          - "Глава 12. Математическое описание вкуса: мой опыт формализации": "gastronomicheskiy-traktat-o-vkusah/ch-12.md"
+          - "Глава 13. Пошаговый алгоритм создания «драматического вкуса»": "gastronomicheskiy-traktat-o-vkusah/ch-13.md"
+      - Часть III. Гастрономия на событии:
+          - Часть III. Гастрономия на событии: "gastronomicheskiy-traktat-o-vkusah/part-3.md"
+          - Глава 14. Кейтеринг как искусство: "gastronomicheskiy-traktat-o-vkusah/ch-14.md"
+          - "Глава 15. Встреча гостей и фуршет: настраиваем вкусовые рецепторы": "gastronomicheskiy-traktat-o-vkusah/ch-15.md"
+          - "Глава 16. Меню как сценарий: от аперитива до дижестива": "gastronomicheskiy-traktat-o-vkusah/ch-16.md"
+          - "Глава 17. Названия блюд как язык, программирующий восприятие": "gastronomicheskiy-traktat-o-vkusah/ch-17.md"
+          - Глава 18. Блюдо как сакральное пространство вкуса: "gastronomicheskiy-traktat-o-vkusah/ch-18.md"
+          - "Глава 19. Драматургия подачи: свет, звук, видео, персонал": "gastronomicheskiy-traktat-o-vkusah/ch-19.md"
+          - Глава 20. Мультисенсорный опыт как синтез пяти чувств: "gastronomicheskiy-traktat-o-vkusah/ch-20.md"
+          - Глава 21. Кулинарные шоу как модель гастрономической драматургии: "gastronomicheskiy-traktat-o-vkusah/ch-21.md"
+          - "Глава 22. Работа с ограничениями: аллергии, диеты, культурные запреты": "gastronomicheskiy-traktat-o-vkusah/ch-22.md"
+      - Заключение: "gastronomicheskiy-traktat-o-vkusah/conclusion.md"
+
 # === Оформление ===
 theme:
   name: material
